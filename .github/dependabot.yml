@@ -14,8 +14,7 @@ updates:
       timezone: "Europe/Oslo"
     groups:
         github-actions-patch-updates:
-            update-types:
-                - "patch"
+            update-types: ["patch"]
   - package-ecosystem: "gradle"
     directory: "/"
     schedule:
@@ -24,8 +23,7 @@ updates:
         timezone: "Europe/Oslo"
     groups:
         gradle-patch-updates:
-            update-types:
-                - "patch"
+            update-types: [ "patch" ]
     ignore:
         # Disse må samsvare med matrikkelen, så vi ønsker ikke masse dependabot updates her
         - dependency-name: "jakarta.*"
