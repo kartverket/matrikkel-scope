@@ -9,10 +9,15 @@ updates:
     directory: ".github/workflows"
     schedule:
       interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/Oslo"
   - package-ecosystem: "gradle"
     directory: "/"
     schedule:
         interval: "daily"
+        time: "06:00"
+        timezone: "Europe/Oslo"
     ignore:
         # Disse må samsvare med matrikkelen, så vi ønsker ikke masse dependabot updates her
         - dependency-name: "jakarta.*"
